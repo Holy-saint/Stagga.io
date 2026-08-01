@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dosted Ways — Exclusive Casino Games</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient background -->
+  <div class="bg-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- ========== LOGIN ========== -->
+  <section id="login-view" class="view">
+    <div class="auth-card">
+      <div class="logo">
+        <span class="logo-icon">♠</span>
+        <h1>DOSTED WAYS</h1>
+        <p class="tagline">Exclusive Private Casino</p>
+      </div>
+      <form id="login-form">
+        <div class="input-group">
+          <label>Email</label>
+          <input type="email" id="login-email" placeholder="you@example.com" required />
+        </div>
+        <div class="input-group">
+          <label>Password</label>
+          <input type="password" id="login-password" placeholder="••••••••" required />
+        </div>
+        <button type="submit" class="btn btn-gold">Enter the Club</button>
+      </form>
+      <p class="auth-switch">New here? <a href="#" id="show-register">Create account</a></p>
+      <p class="demo-hint">Demo: any email + password works</p>
+    </div>
+  </section>
+
+  <!-- ========== REGISTER ========== -->
+  <section id="register-view" class="view hidden">
+    <div class="auth-card">
+      <div class="logo">
+        <span class="logo-icon">♠</span>
+        <h1>DOSTED WAYS</h1>
+        <p class="tagline">Join the Inner Circle</p>
+      </div>
+      <form id="register-form">
+        <div class="input-group">
+          <label>Display Name</label>
+          <input type="text" id="reg-name" placeholder="High Roller" required />
+        </div>
+        <div class="input-group">
+          <label>Email</label>
+          <input type="email" id="reg-email" placeholder="you@example.com" required />
+        </div>
+        <div class="input-group">
+          <label>Password</label>
+          <input type="password" id="reg-password" placeholder="••••••••" required />
+        </div>
+        <button type="submit" class="btn btn-gold">Create Account</button>
+      </form>
+      <p class="auth-switch">Already a member? <a href="#" id="show-login">Sign in</a></p>
+    </div>
+  </section>
+
+  <!-- ========== SUBSCRIPTION ========== -->
+  <section id="subscription-view" class="view hidden">
+    <div class="auth-card sub-card">
+      <div class="logo">
+        <span class="logo-icon">♦</span>
+        <h1>Membership Required</h1>
+        <p class="tagline">Unlock the full Dosted Ways experience</p>
+      </div>
+
+      <div class="plan">
+        <div class="plan-badge">VIP ACCESS</div>
+        <div class="plan-price">$19<span>/mo</span></div>
+        <ul class="plan-features">
+          <li>All 4 exclusive games</li>
+          <li>Unlimited play sessions</li>
+          <li>Priority table access</li>
+          <li>Cancel anytime</li>
+        </ul>
+      </div>
+
+      <form id="payment-form">
+        <div class="input-group">
+          <label>Card Number</label>
+          <input type="text" id="card-number" placeholder="4242 4242 4242 4242" maxlength="19" />
+        </div>
+        <div class="row">
+          <div class="input-group">
+            <label>Expiry</label>
+            <input type="text" id="card-expiry" placeholder="MM/YY" maxlength="5" />
+          </div>
+          <div class="input-group">
+            <label>CVC</label>
+            <input type="text" id="card-cvc" placeholder="123" maxlength="3" />
+          </div>
+        </div>
+        <button type="submit" class="btn btn-gold">Activate Membership</button>
+      </form>
+      <p class="demo-hint">Demo: any card details work — payment is simulated</p>
+      <button class="btn btn-ghost" id="logout-from-sub">Sign out</button>
+    </div>
+  </section>
+
+  <!-- ========== MAIN APP (LOBBY + GAMES) ========== -->
+  <section id="app-view" class="view hidden">
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo-icon small">♠</span>
+        <span>DOSTED WAYS</span>
+      </div>
+      <div class="user-area">
+        <span class="chips" id="chip-display">🪙 1,000</span>
+        <span class="username" id="user-display">Player</span>
+        <button class="btn btn-sm btn-ghost" id="logout-btn">Logout</button>
+      </div>
+    </header>
+
+    <!-- Lobby -->
+    <div id="lobby" class="content">
+      <h2 class="section-title">Choose Your Table</h2>
+      <div class="games-grid">
+        <div class="game-card" data-game="bottle">
+          <div class="game-icon">🍾</div>
+          <h3>Spin the Bottle</h3>
+          <p>Classic party spin with casino flair</p>
+          <button class="btn btn-gold btn-sm">Play</button>
+        </div>
+        <div class="game-card" data-game="cards">
+          <div class="game-icon">🃏</div>
+          <h3>Card Shuffle</h3>
+          <p>Shuffle, draw & test your luck</p>
+          <button class="btn btn-gold btn-sm">Play</button>
+        </div>
+        <div class="game-card" data-game="roulette">
+          <div class="game-icon">🎡</div>
+          <h3>Roulette</h3>
+          <p>Place your bets on the wheel</p>
+          <button class="btn btn-gold btn-sm">Play</button>
+        </div>
+        <div class="game-card" data-game="slots">
+          <div class="game-icon">🎰</div>
+          <h3>Neon Slots</h3>
+          <p>Spin the reels for big wins</p>
+          <button class="btn btn-gold btn-sm">Play</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- GAME: Spin the Bottle -->
+    <div id="game-bottle" class="content game-screen hidden">
+      <button class="back-btn" data-back>← Back to Lobby</button>
+      <h2 class="section-title">Spin the Bottle</h2>
+      <div class="bottle-area">
+        <div class="bottle-circle">
+          <div class="bottle" id="bottle">🍾</div>
+          <div class="pointer"></div>
+        </div>
+        <div class="options-ring">
+          <span class="opt" style="--i:0">Kiss</span>
+          <span class="opt" style="--i:1">Dare</span>
+          <span class="opt" style="--i:2">Truth</span>
+          <span class="opt" style="--i:3">Drink</span>
+          <span class="opt" style="--i:4">Skip</span>
+          <span class="opt" style="--i:5">Wild</span>
+        </div>
+      </div>
+      <p class="result" id="bottle-result">Click Spin to begin</p>
+      <button class="btn btn-gold" id="spin-bottle-btn">Spin</button>
+    </div>
+
+    <!-- GAME: Card Shuffle -->
+    <div id="game-cards" class="content game-screen hidden">
+      <button class="back-btn" data-back>← Back to Lobby</button>
+      <h2 class="section-title">Card Shuffle</h2>
+      <div class="card-area">
+        <div class="deck" id="deck">
+          <div class="card-back"></div>
+          <div class="card-back"></div>
+          <div class="card-back"></div>
+        </div>
+        <div class="drawn-cards" id="drawn-cards"></div>
+      </div>
+      <p class="result" id="cards-result">Shuffle the deck and draw three cards</p>
+      <div class="btn-row">
+        <button class="btn btn-gold" id="shuffle-btn">Shuffle</button>
+        <button class="btn btn-outline" id="draw-btn" disabled>Draw 3</button>
+      </div>
+    </div>
+
+    <!-- GAME: Roulette -->
+    <div id="game-roulette" class="content game-screen hidden">
+      <button class="back-btn" data-back>← Back to Lobby</button>
+      <h2 class="section-title">Roulette</h2>
+      <div class="roulette-layout">
+        <div class="wheel-container">
+          <div class="wheel" id="roulette-wheel">
+            <div class="wheel-inner"></div>
+            <div class="ball" id="ball"></div>
+          </div>
+        </div>
+        <div class="bet-panel">
+          <p class="chips-label">Your chips: <span id="roulette-chips">1000</span></p>
+          <div class="bet-options">
+            <button class="bet-btn" data-bet="red">Red</button>
+            <button class="bet-btn" data-bet="black">Black</button>
+            <button class="bet-btn" data-bet="green">0</button>
+          </div>
+          <div class="bet-amount">
+            <button class="chip-btn" data-amount="10">10</button>
+            <button class="chip-btn" data-amount="50">50</button>
+            <button class="chip-btn" data-amount="100">100</button>
+          </div>
+          <p class="current-bet">Bet: <span id="current-bet">None</span></p>
+          <button class="btn btn-gold" id="spin-roulette-btn" disabled>Spin Wheel</button>
+          <p class="result" id="roulette-result"></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- GAME: Slots -->
+    <div id="game-slots" class="content game-screen hidden">
+      <button class="back-btn" data-back>← Back to Lobby</button>
+      <h2 class="section-title">Neon Slots</h2>
+      <div class="slots-machine">
+        <div class="reels">
+          <div class="reel" id="reel1"><div class="symbols"></div></div>
+          <div class="reel" id="reel2"><div class="symbols"></div></div>
+          <div class="reel" id="reel3"><div class="symbols"></div></div>
+        </div>
+        <div class="slots-display">
+          <p class="result" id="slots-result">Press Spin to play</p>
+          <p class="slots-chips">Chips: <span id="slots-chips">1000</span></p>
+        </div>
+        <button class="btn btn-gold btn-lg" id="spin-slots-btn">SPIN</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
